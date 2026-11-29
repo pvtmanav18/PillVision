@@ -40,6 +40,7 @@ app.add_middleware(
         "http://localhost:3000",
         "http://127.0.0.1:3000",
         "https://pill-vision-alpha.vercel.app",
+        "https://pill-vision-kph5.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
