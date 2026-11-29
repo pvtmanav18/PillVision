@@ -145,12 +145,12 @@ export const PillVisionApp: React.FC = () => {
 
   const { data: doses = [] } = useQuery<ScheduledDose[]>({
     queryKey: ['today-doses', activeProfileId],
-    queryFn: () => apiFetch(`/reminders/today?profile_id=${activeProfileId}`, {}, token),
+    queryFn: () => apiFetch(`/reminders/today?profile_id=profile-demo-self`),
   });
 
   const { data: smartSummary } = useQuery<SmartRemindersSummary>({
     queryKey: ['smart-summary', activeProfileId],
-    queryFn: () => apiFetch(`/reminders/smart-summary?profile_id=${activeProfileId}`, {}, token),
+    queryFn: () => apiFetch(`/reminders/smart-summary?profile_id=profile-demo-self`),
   });
 
   const refreshRoutineData = () => {
