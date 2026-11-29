@@ -35,10 +35,12 @@ app = FastAPI(
 )
 
 app.add_middleware(
-    CORSMiddleware,    
-    allow_origins=["http://localhost:3000",
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
         "http://127.0.0.1:3000",
-        "https://YOUR-FRONTEND-DOMAIN.vercel.app",],
+        "https://pill-vision-alpha.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
