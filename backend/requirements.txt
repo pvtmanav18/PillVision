@@ -36,6 +36,7 @@ spacy>=3.8
 num2words>=0.5
 fasttext-wheel>=0.9.2
 indic-transliteration>=2.3.80
+email-validator
 # Also install IndicTransToolkit (use pure-Python commit @0c60765 on Windows without MSVC) & AI4Bharat NeMo / onnx-asr:
 # pip install --no-deps git+https://github.com/VarunGumma/IndicTransToolkit.git@0c60765
 # pip install sacremoses sacrebleu indic-nlp-library-itt onnx-asr
