@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --royal-emerald: #064e3b;
+  --royal-emerald-mid: #065f46;
+  --midnight-navy: #0f172a;
+  --warm-ivory: #fcfbf7;
+  --ivory-card: #ffffff;
+  --ivory-soft: #f5f1e6;
+  --champagne-gold: #c8a24e;
+  --champagne-soft: #f6eed7;
+  --border-ivory: #e5decb;
+}
+
+html,
+body {
+  background-color: var(--warm-ivory);
+  color: var(--midnight-navy);
+  font-size: 17px;
+  font-family: var(--font-jakarta), 'Noto Sans Devanagari', 'Noto Sans Gujarati', 'Noto Sans Kannada', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.royal-gradient {
+  background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+}
+
+.gold-ring {
+  border: 1.5px solid rgba(200, 162, 78, 0.55);
+}
+
+.royal-card {
+  background: var(--ivory-card);
+  border: 1.5px solid var(--border-ivory);
+  border-radius: 1.25rem;
+  box-shadow: 0 6px 24px -8px rgba(15, 23, 42, 0.08);
+}
+
+.high-contrast-mode {
+  --warm-ivory: #ffffff;
+  --ivory-soft: #f1f5f9;
+  --border-ivory: #0f172a;
+}
+
+.elderly-large {
+  font-size: 1.2rem;
+}
